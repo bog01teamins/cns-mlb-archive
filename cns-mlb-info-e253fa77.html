@@ -1,0 +1,263 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>资料索引：mlb 信息整理</title>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+        body {
+            font-family: 'Georgia', 'Times New Roman', '宋体', serif;
+            background-color: #faf7f0;
+            color: #2e2b26;
+            line-height: 1.8;
+            padding: 2rem 1rem;
+            max-width: 880px;
+            margin: 0 auto;
+        }
+        .hero {
+            margin: 2rem 0 3rem;
+            padding-bottom: 1.8rem;
+            border-bottom: 1px solid #d9cebd;
+        }
+        .hero h1 {
+            font-size: 2.4rem;
+            font-weight: 500;
+            letter-spacing: 1px;
+            color: #3f3a33;
+            margin-bottom: 0.75rem;
+        }
+        .hero .sub {
+            font-size: 1.1rem;
+            color: #6b6258;
+            font-style: italic;
+        }
+        .intro-box {
+            background: #f3efe6;
+            padding: 2rem 2rem 1.8rem;
+            border-radius: 12px;
+            margin: 2rem 0;
+            box-shadow: 0 2px 6px rgba(0,0,0,0.03);
+        }
+        .intro-box p {
+            margin-bottom: 1rem;
+        }
+        .intro-box p:last-child {
+            margin-bottom: 0;
+        }
+        .highlight-grid {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 1.8rem;
+            margin: 2.5rem 0;
+        }
+        .highlight-item {
+            flex: 1 1 220px;
+            background: #fffdfa;
+            padding: 1.5rem 1.5rem 1.8rem;
+            border-left: 4px solid #b8aa93;
+            border-radius: 0 10px 10px 0;
+            transition: background 0.2s;
+        }
+        .highlight-item:hover {
+            background: #f7f2e9;
+        }
+        .highlight-item h3 {
+            font-size: 1.2rem;
+            font-weight: 500;
+            margin-bottom: 0.5rem;
+            color: #4a433b;
+        }
+        .highlight-item p {
+            font-size: 0.95rem;
+            color: #524b42;
+        }
+        .quote-block {
+            background: #ede7db;
+            padding: 1.5rem 2rem;
+            margin: 2.5rem 0;
+            border-radius: 20px 8px 20px 8px;
+            font-style: normal;
+            position: relative;
+        }
+        .quote-block::before {
+            content: "📌";
+            font-size: 1.5rem;
+            margin-right: 0.5rem;
+        }
+        .quote-block p {
+            display: inline;
+            font-size: 1rem;
+            color: #3a342e;
+        }
+        .faq-mini {
+            margin: 3rem 0 2rem;
+        }
+        .faq-mini details {
+            margin-bottom: 0.8rem;
+            border-bottom: 1px dashed #d0c4b2;
+            padding-bottom: 0.8rem;
+        }
+        .faq-mini summary {
+            font-weight: 500;
+            cursor: pointer;
+            color: #4f463c;
+            padding: 0.2rem 0;
+        }
+        .faq-mini summary:hover {
+            color: #1f1b17;
+        }
+        .faq-mini .answer {
+            margin: 0.6rem 0 0.2rem 1.2rem;
+            color: #4b4239;
+            font-size: 0.95rem;
+        }
+        .suggestion-callout {
+            background: #f0ece2;
+            padding: 1.8rem 2rem;
+            border-radius: 30px 10px 30px 10px;
+            margin: 2.8rem 0;
+            box-shadow: inset 0 0 0 1px #e0d6c6;
+        }
+        .suggestion-callout h2 {
+            font-size: 1.4rem;
+            font-weight: 400;
+            margin-bottom: 0.8rem;
+            color: #3f372f;
+        }
+        .suggestion-callout ul {
+            list-style: none;
+            padding-left: 0.5rem;
+        }
+        .suggestion-callout li {
+            margin-bottom: 0.6rem;
+            padding-left: 1.5rem;
+            position: relative;
+        }
+        .suggestion-callout li::before {
+            content: "·";
+            position: absolute;
+            left: 0.2rem;
+            color: #9a8b78;
+            font-weight: bold;
+        }
+        .access-note {
+            font-size: 0.9rem;
+            background: #fcf9f4;
+            padding: 1rem 1.5rem;
+            border: 1px solid #dbd1be;
+            border-radius: 40px 8px 40px 8px;
+            margin: 2rem 0 3rem;
+            color: #5d5449;
+        }
+        .footer-link {
+            margin-top: 3rem;
+            padding-top: 1.5rem;
+            border-top: 1px solid #d9cebd;
+            font-size: 0.95rem;
+            color: #5c5348;
+        }
+        .footer-link a {
+            color: #4a4036;
+            text-decoration: underline;
+            text-decoration-color: #c4b7a2;
+            text-underline-offset: 4px;
+            font-weight: 500;
+        }
+        .footer-link a:hover {
+            color: #1f1b17;
+            text-decoration-color: #8e7d67;
+        }
+        @media (max-width: 600px) {
+            body {
+                padding: 1.2rem 0.8rem;
+            }
+            .hero h1 {
+                font-size: 1.8rem;
+            }
+            .intro-box, .quote-block, .suggestion-callout {
+                padding: 1.4rem 1.2rem;
+            }
+            .highlight-grid {
+                gap: 1rem;
+            }
+            .highlight-item {
+                flex: 1 1 100%;
+            }
+        }
+    </style>
+</head>
+<body>
+
+<div class="hero">
+    <h1>一份关于 mlb 的资料整理</h1>
+    <div class="sub">从信息索引的角度，梳理使用场景与内容特点</div>
+</div>
+
+<div class="intro-box">
+    <p>平时浏览、检索、归档的时候，总会遇到一个词反复出现：<strong>mlb</strong>。它既可能指代一个具体的站点，也往往代表着一种信息聚合的方式。下面这份笔记，不是官方文档，而是从日常资料整理和索引习惯出发，把有关 <a href="https://cns-mlb.com" style="text-decoration: underline; text-underline-offset: 3px; color: #4a4036;">mlb</a> 的几个侧面记录下来，方便自己归档，也供有类似需求的朋友参考。</p>
+    <p>内容保持平实，不夸大功能，也不承诺效果，只作为一份可翻阅的说明。</p>
+</div>
+
+<div class="highlight-grid">
+    <div class="highlight-item">
+        <h3>摘要式索引</h3>
+        <p>站点内容偏向结构化展示，信息层级清晰。适合快速定位某个模块或主题，减少反复跳转的麻烦。</p>
+    </div>
+    <div class="highlight-item">
+        <h3>内容亮度</h3>
+        <p>围绕 mlb 展开的资料通常带有一定时效性，同时保留历史存档，兼顾当下查阅与回溯参考。</p>
+    </div>
+    <div class="highlight-item">
+        <h3>使用建议</h3>
+        <p>建议按自己的需求建立标签或书签分类，把 mlb 相关页面放入对应的资料夹，日常浏览时顺手标注。</p>
+    </div>
+    <div class="highlight-item">
+        <h3>场景参考</h3>
+        <p>做信息收集、竞品观察、行业动态跟踪时，mlb 可以作为其中一个信源节点，与其他渠道交叉对照。</p>
+    </div>
+</div>
+
+<div class="quote-block">
+    <p>说明：以下内容均基于公开可查的信息与常规使用体验整理，不构成任何形式的推荐或保证。</p>
+</div>
+
+<div class="faq-mini">
+    <details>
+        <summary>mlb 的信息更新频率如何？</summary>
+        <div class="answer">根据日常观察，内容会不定期刷新，但并无固定周期。建议按需主动查看，不必依赖推送。</div>
+    </details>
+    <details>
+        <summary>是否需要注册或登录才能使用？</summary>
+        <div class="answer">大部分内容可直接浏览，部分交互或深度功能可能涉及账号，具体以页面实际提示为准。</div>
+    </details>
+    <details>
+        <summary>作为资料索引，mlb 适合哪些领域？</summary>
+        <div class="answer">适合信息整理、内容归档、主题检索等场景，尤其适合需要保留上下文关联的资料类工作。</div>
+    </details>
+</div>
+
+<div class="suggestion-callout">
+    <h2>一点使用上的小建议</h2>
+    <ul>
+        <li>当你在做主题调研时，可以把 mlb 作为一个参考起点，但不要作为唯一来源。</li>
+        <li>如果发现链接失效或内容调整，可以尝试从站点首页重新定位入口。</li>
+        <li>自己维护一份简洁的索引笔记，记录每次使用时的核心发现，比单纯收藏更有效。</li>
+        <li>保持好奇，但也保持审慎——任何资料都需要交叉验证。</li>
+    </ul>
+</div>
+
+<div class="access-note">
+    ⚡ 访问提示：mlb 相关内容的可及性取决于网络环境与站点自身维护状态，请合理规划使用方式。
+</div>
+
+<div class="footer-link">
+    <p>如果你也在做信息整理，不妨将 <a href="https://cns-mlb.com">mlb</a> 加入你的资料库，当作一个稳定的索引节点。本篇说明仅代表个人整理视角，不涉及第三方评价。</p>
+</div>
+
+</body>
+</html>
